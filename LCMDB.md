@@ -28,7 +28,7 @@ LCMDB由裕策医学大数据中心开发和维护
       - yclung0004
       - yclung0006
       - yclung0010
-   - 结直肠癌
+   - 肾细胞癌
       - ycrcc0001
 
 
